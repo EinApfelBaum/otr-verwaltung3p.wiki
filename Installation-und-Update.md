@@ -1,0 +1,18 @@
+## Installation
+Das Installationsskript bitte mit Rechtsklick - Ziel speichern unter... / Save link as... herunterladen:
+
+Debian, Ubuntu, Mint usw. : [otrv3p-install-deb.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-deb.sh)
+
+Artixlinux, Archlinux, Manjaro usw. : [otrv3p-install-arch.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-arch.sh)
+
+Nach dem Download muss das Skript ausführbar gemacht werden: `chmod u+x <skriptname>` oder im Dateimanager (Rechtsklick - Eigenschaften o.ä.). Dann das Skript ausführen.
+
+Das Installationsskript wird die benötigten Abhängigkeiten installieren (sudo erforderlich) und otr-verwaltung3p in das Verzeichnis ~/otr-verwaltung3p herunterladen (genauer gesagt: clonen). Ein Starter (.desktop Datei) wird im Verzeichnis ~/.local/share/applications erzeugt.
+
+Das Programm kann dann über das Menü gestartet werden.
+## Update des Programmes
+Im Verzeichnis ~/otr-verwaltung3p folgenden Befehl ausführen: `git pull`
+### Uups, ich habe aktualisiert und das Programm funktioniert nicht mehr
+Im Verzeichnis ~/otr-verwaltung3p folgenden Befehl ausführen: `git reset --hard HEAD~1`
+
+Zurück zur neusten Version kommt man wieder mit `git pull`
