@@ -1,5 +1,5 @@
 Keyboard shortcuts:
 
-[[/images/keys/computer_key_arrow_right_t-small.png|arrowright]] Ein frame vor
+`Pfeil rechts: Ein Frame vor`
 
-[[/images/keys/computer_key_arrow_left_t-small.png|arrowleft]] Ein Frame zurück
+`Pfeil links : Ein Frame zurück`
