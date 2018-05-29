@@ -1,4 +1,4 @@
-Keyboard shortcuts:
+## Keyboard shortcuts:
 
 `Pfeil rechts: Ein Frame vor`
 
