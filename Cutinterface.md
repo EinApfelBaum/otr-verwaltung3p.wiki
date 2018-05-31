@@ -1,23 +1,31 @@
 ## Keyboard shortcuts:
 
-`Pfeil rechts: Ein Frame vor`
+### Der Sucher (bekannt aus Cutana):
+`Strg-Pfeil rechts/links (Ctrl-Right/Left)`, Zurücksetzen der Sprungweite: `Strg-Pfeil unten (Ctrl-Down)`
 
-`Pfeil links : Ein Frame zurück`
+Der Sucher springt anfangs 2000 Frames vorwärts bzw. rückwärts, bei jedem Richtungswechsel halbiert sich die Zahl der Frames. Durch `Strg-Pfeil unten (Ctrl-Down)` wird die Sprungweite auf 2000 Frames zurückgesetzt.
 
-`Pfeil oben (Up): Ein Keyframe vor.`
+Die Standardsprungweite von 2000 kann man in den Einstellungen - Tab Cutinterface einstellen.
 
-`Pfeil unten (Down): Ein Keyframe zurück.`
+### Normale Shortcuts:
+Ein Frame vor: `Pfeil rechts`
 
-`Pos1 (Home) oder [ (BracketLeft): Marker A setzen`
+Ein Frame zurück: `Pfeil links`
 
-`Ende (End) oder ] (BracketRight): Marker B setzen`
+Ein Keyframe vor: `Pfeil oben (Up)`
 
-`Bild auf (PageUp): Zum Anfang des Schnittes`
+Ein Keyframe zurück: `Pfeil unten (Down)`
 
-`Bild ab (PageDown): Zum Ende des Schnittes`
+Marker A setzen: `Pos1 (Home) oder [ (BracketLeft)`
 
-`Entf (Del): "Bereich entfernen" bzw. "Veränderung übernehmen"`
+Marker B setzen: `Ende (End) oder ] (BracketRight)`
 
-`L: Lade Cutlist`
+Zum Anfang des Schnittes: `Bild auf (PageUp)`
 
-`Leertaste (Space): Play / Pause`
+Zum Ende des Schnittes: `Bild ab (PageDown)`
+
+"Bereich entfernen" bzw. "Veränderung übernehmen": `Entf (Del)`
+
+Lade Cutlist: `L`
+
+Play / Pause: `Leertaste (Space)`
