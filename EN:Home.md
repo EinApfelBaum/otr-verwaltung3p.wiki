@@ -1,3 +1,4 @@
+Auf Deutsch lesen: [DE:Home](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Home)
 ### [Installation and Update](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/EN:Installation-and-update)
 # What is otr-verwaltung3p?
 otr-verwaltung3p was built to manage and edit _only_ video recordings downloaded from [www.onlinetvrecorder.com](http://www.onlinetvrecorder.com)
