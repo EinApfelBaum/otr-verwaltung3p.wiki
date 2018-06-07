@@ -1,3 +1,4 @@
+Auf Deutsch lesen: [DE:Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface)
 ## Keyboard shortcuts:
 
 ### The seeker (featured by Cutana):
