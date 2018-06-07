@@ -16,9 +16,9 @@ Ein Keyframe vor: `Pfeil oben (Up)`
 
 Ein Keyframe zurück: `Pfeil unten (Down)`
 
-Marker A setzen: `Pos1 (Home) oder [ (BracketLeft)`
+Marker A setzen: `Pos1 (Home)` oder `[ (BracketLeft)`
 
-Marker B setzen: `Ende (End) oder ] (BracketRight)`
+Marker B setzen: `Ende (End)` oder `] (BracketRight)`
 
 Zum Anfang des Schnittes: `Bild auf (PageUp)`
 
