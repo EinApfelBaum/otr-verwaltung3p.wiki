@@ -2,7 +2,7 @@
 # Was ist otr-verwaltung3p?
 otr-verwaltung3p ist ein Programm zur Verwaltung und Bearbeitung _nur_ von Videoaufzeichnungen von [www.onlinetvrecorder.com](http://www.onlinetvrecorder.com)
 ## Was kann otr-verwaltung3p?
-* otrkey-Dateien dekodieren (mit otrdecoder oder otrtool)
+* otrkey-Dateien dekodieren (mit otrdecoder oder [otrtool](https://github.com/otrtool/otrtool))
 * Zur Videodatei passende cutlist herunterladen und damit schneiden (Cutinterface)
 * Video framegenau schneiden (smartmkvmerge, d.h. nur der Bereich um die Schnittpunkte herum wird reencodiert)
 * Cutlists selbst erstellen und hochladen
