@@ -1,3 +1,4 @@
+[Auf deutsch lesen](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-und-Update)
 ## Installation
 Download the installation script: Rightclick - Save link as...
 
