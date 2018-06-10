@@ -3,7 +3,7 @@
   * [Bedienung](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Bedienung)
     * [Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface)
 
-* [English](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/EN_Home)
-  * [Installation and update](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/EN:Installation-and-update)
+* [English](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Home_en)
+  * [Installation and update](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-and-update_en)
   * Usage
-    * [Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/EN:Cutinterface)
+    * [Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_en)
