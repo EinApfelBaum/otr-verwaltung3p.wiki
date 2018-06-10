@@ -10,7 +10,7 @@
 `Strg - Pfeil abwärts`  Zurücksetzen der Sprungweite
 
 Der Sucher springt anfangs 2000 Frames vorwärts bzw. rückwärts, bei jedem Richtungswechsel halbiert sich die Zahl der Frames. 
-Die Standardsprungweite von 2000 kann man in den `Bearbeiten - Einstellungen - Tab: Cutinterface` einstellen.
+Die Standardsprungweite von 2000 kann man in den Einstellungen (`Bearbeiten - Einstellungen - Tab: Cutinterface`) festlegen.
 
 ### Andere Shortcuts:
 Ein Frame vor: `Pfeil rechts`
@@ -29,20 +29,20 @@ Ein Keyframe zurück: `Pfeil abwärts`
 
 100 Frames zurück: `Shift - Pfeil abwärts`
 
-Marker A setzen: `Pos1` oder `[`
-
-Marker B setzen: `Ende` oder `]`
-
 Springe zu Marker A: `Bild auf`
 
 Springe zu Marker B: `Bild ab`
 
+Marker A setzen: `Pos1` oder `[`
+
+Marker B setzen: `Ende` oder `]`
+
 "Entfernen" bzw. "Übernehmen": `Entf`
+
+Nächster Schnitt: `N`
+
+Vorheriger Schnitt: `B`
 
 Lade Cutlist: `L`
 
 Play / Pause: `Leertaste`
-
-Nächster cut: `N`
-
-Vorheriger cut: `B`
