@@ -23,15 +23,15 @@ One keyframe forward: `Up`
 
 One keyframe backward: `Down`
 
-Set marker A: `Home` or `[ (BracketLeft)`
+Set marker A: `Home` or `[`
 
-Set marker B: `End` or `] (BracketRight)`
+Set marker B: `End` or `]`
 
 To start of cut: `PageUp`
 
 To end of cut: `PageDown`
 
-"Bereich entfernen (delete range)" bzw. "Veränderung übernehmen (commit change)": `Del`
+"Entfernen" (delete range) or "Übernehmen" (commit change): `Del`
 
 Load cutlist: `L`
 
