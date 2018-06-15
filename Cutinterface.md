@@ -10,7 +10,7 @@
 `Strg - Pfeil abwärts`  Zurücksetzen der Sprungweite
 
 Der Sucher springt anfangs 2000 Frames vorwärts bzw. rückwärts, bei jedem Richtungswechsel halbiert sich die Zahl der Frames. 
-Die Standardsprungweite von 2000 kann man in den Einstellungen (`Bearbeiten - Einstellungen - Tab: Cutinterface`) festlegen.
+Die Standardsprungweite von 2000 kann man in den Einstellungen (`Bearbeiten - Einstellungen - Tab: Cutinterface`) ändern.
 
 ### Andere Shortcuts:
 Ein Frame vor: `Pfeil rechts`
