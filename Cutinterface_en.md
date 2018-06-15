@@ -12,7 +12,7 @@ The seeker begins with a jump width of 2000 frames forward/backward, every chang
 
 `Ctrl-Down` will reset the width to the default.
 
-You can adjust the default jump width in `Einstellungen - Tab: Cutinterface`.
+You can adjust the default jump width in `Bearbeiten - Einstellungen - Tab: Cutinterface`.
 
 ### Other Shortcuts:
 One frame forward: `Right`
@@ -23,6 +23,14 @@ One keyframe forward: `Up`
 
 One keyframe backward: `Down`
 
+10 Frames forward: `Shift - Right`
+
+10 Frames backward: `Shift - Left`
+
+100 Frames forward: `Shift - Up`
+
+100 Frames backward: `Shift - Down`
+
 Set marker A: `Home` or `[`
 
 Set marker B: `End` or `]`
@@ -32,6 +40,10 @@ To start of cut: `PageUp`
 To end of cut: `PageDown`
 
 "Entfernen" (delete range) or "Übernehmen" (commit change): `Del`
+
+Next cut: N
+
+Previous cut: B
 
 Load cutlist: `L`
 
