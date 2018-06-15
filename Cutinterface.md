@@ -12,7 +12,7 @@
 Der Sucher springt anfangs 2000 Frames vorwärts bzw. rückwärts, bei jedem Richtungswechsel halbiert sich die Zahl der Frames. 
 Die Standardsprungweite von 2000 kann man in den Einstellungen (`Bearbeiten - Einstellungen - Tab: Cutinterface`) ändern.
 
-### Andere Shortcuts:
+### Navigation:
 Ein Frame vor: `Pfeil rechts`
 
 Ein Frame zurück: `Pfeil links`
@@ -29,6 +29,7 @@ Ein Keyframe zurück: `Pfeil abwärts`
 
 100 Frames zurück: `Shift - Pfeil abwärts`
 
+### Schneiden
 Springe zu Marker A: `Bild auf`
 
 Springe zu Marker B: `Bild ab`
@@ -43,6 +44,7 @@ Nächster Schnitt: `N`
 
 Vorheriger Schnitt: `B`
 
+### Sonstiges
 Lade Cutlist: `L`
 
 Play / Pause: `Leertaste`
