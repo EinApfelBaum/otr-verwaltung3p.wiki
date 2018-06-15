@@ -6,11 +6,9 @@
 
 `Ctrl-Left` 2000 (default) frames backward.
 
-`Ctrl-Down` Reset jump width to default value.
+`Ctrl-Down` Reset jump width to the default value.
 
 The seeker begins with a jump width of 2000 frames forward/backward, every change of the direction will halve the jump width.
-
-`Ctrl-Down` will reset the jump width to the default value.
 
 You can adjust the default jump width in `Bearbeiten - Einstellungen - Tab: Cutinterface`.
 
