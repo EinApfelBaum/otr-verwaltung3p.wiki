@@ -10,7 +10,7 @@
 
 The seeker begins with a jump width of 2000 frames forward/backward, every change of the direction will halve the jump width.
 
-You can adjust the default jump width in `Bearbeiten - Einstellungen - Tab: Cutinterface`.
+You can adjust the default jump width in `Bearbeiten - Einstellungen - Tab: Cutinterface` or maybe it is `Bearbeiten - Preferences - Tab: Cutinterface`.
 
 ### Navigation:
 One frame forward: `Right`
