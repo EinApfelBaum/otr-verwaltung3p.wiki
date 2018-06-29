@@ -1,6 +1,6 @@
 [Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-and-update_en)
 ## Installation
-Das Installationsskript bitte mit Rechtsklick - Ziel speichern unter... / Save link as... herunterladen:
+Das passende Installationsskript bitte mit Rechtsklick - Ziel speichern unter... / Save link as... herunterladen:
 
 Debian, Ubuntu, Mint usw. : [otrv3p-install-deb.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-deb.sh)
 
