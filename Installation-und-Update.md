@@ -6,7 +6,7 @@ Debian, Ubuntu, Mint usw. : [otrv3p-install-deb.sh](https://raw.githubuserconten
 
 Artixlinux, Archlinux, Manjaro usw. : [otrv3p-install-arch.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-arch.sh)
 
-OpenSuse Leap 15 (erfordert die Aktivierung des "Packman" repository): [otrv3p-install-opensuse_WIP.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-opensuse_WIP.sh)
+OpenSuse Leap 15 (erfordert die Aktivierung des "Packman" repository): [otrv3p-install-opensuse_leap.sh](https://raw.githubusercontent.com/EinApfelBaum/otr-verwaltung3p/master/installscripts/otrv3p-install-opensuse_leap.sh)
 
 Nach dem Download muss das Skript ausführbar gemacht werden: `chmod u+x <skriptname>` oder im Dateimanager (Rechtsklick - Eigenschaften o.ä.). Dann das Skript ausführen.
 
