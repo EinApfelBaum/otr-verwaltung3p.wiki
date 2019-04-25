@@ -8,7 +8,7 @@ Artixlinux, Archlinux, Manjaro usw. : [otrv3p-install-arch.sh](https://raw.githu
 
 OpenSuse Leap 15 (erfordert die Aktivierung des "Packman" repository): [otrv3p-install-opensuse_leap.sh](https://raw.githubusercontent.com/EinApfelBaum/otr-verwaltung3p/master/installscripts/otrv3p-install-opensuse_leap.sh)
 
-Nach dem Download muss das Skript ausführbar gemacht werden: `chmod u+x <skriptname>` oder im Dateimanager (Rechtsklick - Eigenschaften o.ä.). Dann das Skript ausführen.
+Nach dem Download muss das Skript ausführbar gemacht werden: `chmod u+x <skriptname>` oder im Dateimanager (Rechtsklick - Eigenschaften o.ä.). Dann ein Terminal im Skriptverzeichnis öffnen und das Skript mit ./<skriptname> starten.
 
 Das Installationsskript wird die benötigten Abhängigkeiten installieren (sudo erforderlich) und otr-verwaltung3p in das Verzeichnis ~/otr-verwaltung3p herunterladen (genauer gesagt: clonen). Ein Starter (.desktop Datei) wird im Verzeichnis ~/.local/share/applications erzeugt.
 
