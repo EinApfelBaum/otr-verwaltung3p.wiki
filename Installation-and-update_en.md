@@ -2,11 +2,11 @@
 ## Installation
 Download the installation script: Rightclick - Save link as...
 
-Debian, Ubuntu, Mint etc. : [otrv3p-install-deb.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-deb.sh)
+Debian, Ubuntu, Mint etc. : [otrv3p-install-deb.sh](https://raw.githubusercontent.com/gCurse/support/master/otrv3p_installation_scripts/otrv3p-install-deb.sh)
 
-Artixlinux, Archlinux, Manjaro etc. : [otrv3p-install-arch.sh](https://raw.githubusercontent.com/einapfelbaum/otr-verwaltung3p/master/installscripts/otrv3p-install-arch.sh)
+Artixlinux, Archlinux, Manjaro etc. : [otrv3p-install-arch.sh](https://raw.githubusercontent.com/gCurse/support/master/otrv3p_installation_scripts/otrv3p-install-arch.sh)
 
-OpenSuse Leap 15 (The "Packman" repository needs to be activated): [otrv3p-install-opensuse_leap.sh](https://raw.githubusercontent.com/EinApfelBaum/otr-verwaltung3p/master/installscripts/otrv3p-install-opensuse_leap.sh)
+OpenSuse Leap 15 (The "Packman" repository needs to be activated): [otrv3p-install-opensuse_leap.sh](https://raw.githubusercontent.com/gCurse/support/master/otrv3p_installation_scripts/otrv3p-install-opensuse_leap.sh)
 
 After downloading make the script executable: `chmod u+x <scriptname>` or in the filemanager `Rightclick -> Properties`. Open a terminal in the script's folder an execute it: `./<scriptname>`.
 
@@ -18,4 +18,4 @@ Open a terminal in the folder ~/otr-verwaltung3p and issue the command: `git pul
 ### Oops, I updated and the program doesn't work as expected
 Open a terminal in the folder ~/otr-verwaltung3p and issue the command: `git reset --hard HEAD~1` to go back to the previous version.
 
-After a reset you can always update to the latest version with `git pull`
+After a reset you can always update to the latest version with `git pull`.
