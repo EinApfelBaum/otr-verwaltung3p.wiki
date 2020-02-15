@@ -6,4 +6,4 @@ otr-verwaltung3p was built to manage and edit _only_ video recordings downloaded
 * Download a corresponding cutlist and cut video (Cutinterface)
 * Frame-accurate cutting and smart reencoding (smartmkvmerge)
 * Create cutlists and upload it to [cutlist.at](http://cutlist.at) (you'll need a personal url for uploading, see [cutlist.at](http://cutlist.at))
-* Visually check the quality of the cuts with mplayer or mpv (after cutting)
+* Visually check the quality of the cuts with mpv (after cutting)

@@ -4,7 +4,7 @@
 
 [otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
 
-[otr-verwaltung3p-vdub (only needed to cut very old files, about 2011/12 and older)](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub)
+[otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub) (only needed to cut very old files, about 2011/12 and older).
 
 #### For Debian and Ubuntu:
 

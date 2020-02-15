@@ -8,4 +8,4 @@ otr-verwaltung3p ist ein Programm zur Verwaltung und Bearbeitung _nur_ von Video
 * Cutlists selbst erstellen und hochladen
 * Mehrere Dateien gleichzeitig verarbeiten
 * Cutlists nach dem Schneiden bewerten
-* Schnitte der Datei mit mplayer oder mpv visuell prüfen (nach dem Schneiden)
+* Schnitte der Datei mit mpv visuell prüfen (nach dem Schneiden)
