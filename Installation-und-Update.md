@@ -2,13 +2,16 @@
 ## Installation
 #### Für Archlinux im AUR:
 
+[otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwaltung3p-dev)
+
 [otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
 
-[otr-verwaltung3p-vdub)](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub) (nur benötigt um sehr alte Dateien zu schneiden, ungefähr 2011/12 und älter).
+~~[otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub) (nur benötigt um sehr alte Dateien zu schneiden, ungefähr 2011/12 und älter).~~
+
+Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden.
 
 #### Für Debian und Ubuntu:
+Es werden nur Systeme unterstuetzt, die eine Python-Version >= 3.6 bereitstellen.
 
-Eigentlich kommt es (wahrscheinlich) nur auf die Python-Version an: gebt im Terminal `python3 --version` ein um die Python-version zu sehen. Die ersten beiden Zahlen sind maßgebend.
+[otr-verwaltung3p-dev](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b5/otr-verwaltung3p-dev-1.0.0b5-1-all.deb)
 
-[Hier kann man passende Pakete laden](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/)
-(Links neben "Assets" auf das Dreieck klicken)
