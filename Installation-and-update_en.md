@@ -1,14 +1,11 @@
 [Auf deutsch lesen](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-und-Update)
+
 ## Installation
-#### For Archlinux "packages" are in the AUR:
+#### Only OS-versions providing python >= 3.6 are supported.
+#### Archlinux AUR:
+semi-stable [otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwaltung3p-dev)
 
-[otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
+unstable [otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
 
-[otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub) (only needed to cut very old files, about 2011/12 and older).
-
-#### For Debian and Ubuntu:
-
-It (probably) only depends on the python version: enter `python3 --version` in the terminal to see your python version. Only the first two numbers are relevant.
-
-[Here you can download suitable packages](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/)
-(Click on the triangle to the left of "Assets")
+#### Debian and Ubuntu:
+semi-stable [otr-verwaltung3p-dev](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b5/otr-verwaltung3p-dev-1.0.0b5-1-all.deb)
