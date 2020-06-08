@@ -9,3 +9,10 @@ unstable [otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwa
 
 #### Debian and Ubuntu:
 semi-stable [otr-verwaltung3p-dev-1.0.0b6](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b6/otr-verwaltung3p-dev-1.0.0b6.deb)
+
+#### OpenSuse Leap and maybe Tumbleweed:
+You need to have the "Packman" repository enabled (as far as I know, not sure about Tumbleweed).
+
+[otrv3p-install-opensuse_leap-dev.sh](https://github.com/gCurse/support/blob/master/otrv3p_installation_scripts/otrv3p-install-opensuse_leap-dev.sh)
+
+Please report issues here: [otrv3p-install-opensuse_leap-dev.sh issues](https://github.com/gCurse/support/issues)
