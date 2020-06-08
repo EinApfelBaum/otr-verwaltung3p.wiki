@@ -1,5 +1,5 @@
 [Auf Deutsch lesen](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface)
-## Keyboard shortcuts:
+## Keyboard/Mouse shortcuts:
 
 ### The seeker (featured by Cutana):
 `Alt - Right` 80 Sekunden forward / `Alt - Mouse wheel forward` (Mouse wheel only version 1.0.0b7+)
