@@ -3,31 +3,41 @@
 
 ### Der Sucher (bekannt aus Cutana):
 
-`Strg - Pfeil rechts`  2000 Frames vor
+`Alt - Pfeil rechts` 80 Sekunden vor / `Strg-Shift - Mausrad vor` (Mausrad ab Version 1.0.0b7)
 
-`Strg - Pfeil links`  2000 Frames zurück
+`Alt - Pfeil links` 80 Sekunden zurück / `Strg-Shift - Mausrad zurück` (Mausrad ab Version 1.0.0b7)
 
-`Strg - Pfeil abwärts`  Zurücksetzen der Sprungweite
+`Alt - Pfeil abwärts` Zurücksetzen der Sprungweite
 
-Der Sucher springt anfangs 2000 Frames vorwärts bzw. rückwärts, bei jedem Richtungswechsel halbiert sich die Zahl der Frames. 
-Die Standardsprungweite von 2000 kann man in den Einstellungen (`Bearbeiten - Einstellungen - Tab: Cutinterface`) ändern.
+Der Sucher springt anfangs 80 Sekunden vorwärts bzw. rückwärts, bei jedem Richtungswechsel halbiert sich die Zahl der Sekunden. 
+Die Standardsprungweite von 80 Sekunden kann man in den Einstellungen (`Bearbeiten - Einstellungen - Tab: Cutinterface`) ändern.
 
 ### Navigation:
-Ein Frame vor: `Pfeil rechts`
+Wenn sich der Mauszeiger auf dem Slider befindet, kann mit dem Mausrad navigiert werden.
 
-Ein Frame zurück: `Pfeil links`
+Ein Frame vor: `Pfeil rechts` / `Mausrad vor`
 
-Ein Keyframe vor: `Pfeil aufwärts`
-
-Ein Keyframe zurück: `Pfeil abwärts`
+Ein Frame zurück: `Pfeil links` / `Mausrad zurück`
 
 10 Frames vor: `Shift - Pfeil rechts`
 
 10 Frames zurück: `Shift - Pfeil links`
 
-100 Frames vor: `Shift - Pfeil aufwärts`
+4 Sekunden vor: `Shift - Pfeil aufwärts` / `Shift - Mausrad vor`
 
-100 Frames zurück: `Shift - Pfeil abwärts`
+4 Sekunden zurück: `Shift - Pfeil abwärts` / `Shift - Mausrad zurück`
+
+20 Sekunden vor: `Strg - Pfeil aufwärts` / `Strg - Mausrad vor`
+
+20 Sekunden zurück: `Strg - Pfeil abwärts` / `Strg - Mausrad zurück`
+
+Ein Keyframe vor: `Pfeil aufwärts` / `Strg-Shift - Mausrad vor` (Mausrad ab Version 1.0.0b7)
+
+Ein Keyframe zurück: `Pfeil abwärts` / `Strg-Shift - Mausrad zurück` (Mausrad ab Version 1.0.0b7)
+
+Anfang Video: `Strg - Pos1` (ab Version 1.0.0b7)
+
+Ende Video: `Strg - Ende` (ab Version 1.0.0b7)
 
 ### Schneiden
 Springe zu Marker A: `Bild auf`
@@ -48,3 +58,9 @@ Vorheriger Schnitt: `B`
 Lade Cutlist: `L`
 
 Play / Pause: `Leertaste`
+
+Undo: `Alt - U`
+
+Abbrechen: `Alt - A`
+
+Schneiden: `Alt - S`
