@@ -15,4 +15,4 @@ You need to have the "Packman" repository enabled (as far as I know, not sure ab
 
 [otrv3p-install-opensuse_leap-dev.sh](https://github.com/gCurse/support/blob/master/otrv3p_installation_scripts/otrv3p-install-opensuse_leap-dev.sh)
 
-Please report issues here: [otrv3p-install-opensuse_leap-dev.sh issues](https://github.com/gCurse/support/issues)
+Please report issues regarding OpenSuse script here: [otrv3p opensuse install issues](https://github.com/gCurse/support/issues)
