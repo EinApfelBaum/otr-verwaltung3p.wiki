@@ -1,5 +1,5 @@
 [Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_en)
-## Keyboard shortcuts:
+## Keyboard/Maus shortcuts:
 
 ### Der Sucher (bekannt aus Cutana):
 
