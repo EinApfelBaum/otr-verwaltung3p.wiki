@@ -9,5 +9,5 @@
 Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden.
 
 #### Für Debian und Ubuntu:
-[otr-verwaltung3p-dev](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b6/otr-verwaltung3p-dev-1.0.0b6.deb)
+[otr-verwaltung3p-dev-1.0.0b6](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b6/otr-verwaltung3p-dev-1.0.0b6.deb)
 
