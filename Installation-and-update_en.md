@@ -8,4 +8,4 @@ semi-stable [otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwal
 unstable [otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
 
 #### Debian and Ubuntu:
-semi-stable [otr-verwaltung3p-dev](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b5/otr-verwaltung3p-dev-1.0.0b5-1-all.deb)
+semi-stable [otr-verwaltung3p-dev-1.0.0b6](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b6/otr-verwaltung3p-dev-1.0.0b6.deb)
