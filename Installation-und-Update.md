@@ -1,19 +1,26 @@
 [Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-and-update_en)
 ## Installation
-#### Es werden nur Systeme unterstuetzt, die eine Python-Version >= 3.6 bereitstellen.
+#### Es werden nur Systeme unterstützt, die eine Python-Version >= 3.6 bereitstellen.
+Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden. Mit dem neuen HD-Format gibt es noch Probleme bei der Positionierung der Schnittpunkte. Schneiden mit vdub ist eine Alternative ("Bearbeiten-> Einstellungen->Schneiden->HD neu 2020" auf intern-vdub setzen). Dafür muss natürlich das Paket otr-verwaltung3p-vdub installiert sein.
 #### Für Archlinux im AUR:
 [otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwaltung3p-dev)
 
 [otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
 
-Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden.
+([otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub/))
 
 #### Für Debian und Ubuntu:
-[otr-verwaltung3p-dev-1.0.0b6](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b6/otr-verwaltung3p-dev-1.0.0b6.deb)
+[otr-verwaltung3p-dev-1.0.0b7](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otr-verwaltung3p-dev-1.0.0b7.deb)
 
-#### OpenSuse Leap and maybe Tumbleweed:
-You need to have the "Packman" repository enabled (as far as I know, not sure about Tumbleweed).
+([otr-verwaltung3p-vdub-1.0.0.deb](https://github.com/gCurse/otr-verwaltung3p-vdub/releases/download/v1.0.0/otr-verwaltung3p-vdub-1.0.0.deb))
+
+#### OpenSuse Leap und evtl. Tumbleweed:
+Das "Packman" repository muss aktiviert sein.
 
 [otrv3p-install-opensuse_leap-dev.sh](https://github.com/gCurse/support/blob/master/otrv3p_installation_scripts/otrv3p-install-opensuse_leap-dev.sh)
 
-Please report issues here: [otrv3p-install-opensuse_leap-dev.sh issues](https://github.com/gCurse/support/issues)
+##### otr-verwaltung3p-vdub installieren (optional):
+1. Download [otr-verwaltung3p-vdub-1.0.0.tar.gz](https://github.com/gCurse/otr-verwaltung3p-vdub/archive/v1.0.0.tar.gz) und entpacke es (`tar -zxvf otr-verwaltung3p-vdub-1.0.0.tar.gz otr-verwaltung3p-vdub-1.0.0/intern-VirtualDub --strip-components 1`).
+1. Kopiere oder verschiebe den Ordner "intern-VirtualDub" to `~/otr-verwaltung3p/data/tools`.
+
+Fehler bitte hier melden: [otrv3p-install-opensuse_leap-dev.sh issues](https://github.com/gCurse/support/issues)
