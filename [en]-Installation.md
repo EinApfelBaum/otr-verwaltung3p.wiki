@@ -1,4 +1,4 @@
-[Auf deutsch lesen](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-und-Update)
+[Auf deutsch lesen](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation)
 
 ## Installation
 #### Only OS-versions providing python >= 3.6 are supported.
