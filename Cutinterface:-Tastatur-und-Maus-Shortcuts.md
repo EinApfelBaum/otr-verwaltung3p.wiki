@@ -1,4 +1,4 @@
-[Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_shortcuts_en)
+[Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface:-Keyboard-and-mouse-shortcuts)
 ## Keyboard/Maus shortcuts:
 
 ### Der Sucher (bekannt aus Cutana):
