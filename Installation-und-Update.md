@@ -3,16 +3,20 @@
 #### Es werden nur Systeme unterstützt, die eine Python-Version >= 3.6 bereitstellen.
 Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden. Mit dem neuen HD-Format gibt es noch Probleme bei der Positionierung der Schnittpunkte. Schneiden mit vdub ist eine Alternative ("Bearbeiten-> Einstellungen->Schneiden->HD neu 2020" auf intern-vdub setzen). Dafür muss natürlich das Paket otr-verwaltung3p-vdub installiert sein.
 #### Für Archlinux im AUR:
-[otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwaltung3p-dev)
+##### Achtung: Das Schneiden funktioniert NICHT mit der nativen Archlinux Version des x264! Ich habe ein neues Paket erstellt:
 
-[otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git)
+[x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz](https://github.com/gCurse/support/releases/download/0.0.1/x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz), [PKGBUILD](https://github.com/gCurse/pkgbuilds/blob/master/x264-extended/PKGBUILD) (basiert auf *x264-git* aus dem AUR)
+
+[otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwaltung3p-dev) (semi-stabil)
+
+[otr-verwaltung3p-dev-git](https://aur.archlinux.org/packages/otr-verwaltung3p-dev-git) (instabil)
 
 ([otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub/))
 
 #### Für Debian und Ubuntu:
-[otr-verwaltung3p-dev-1.0.0b7](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otr-verwaltung3p-dev-1.0.0b7.deb)
+[otr-verwaltung3p-dev-1.0.0b7](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otr-verwaltung3p-dev-1.0.0b7.deb) (semi-stabil)
 
-([otr-verwaltung3p-vdub-1.0.0.deb](https://github.com/gCurse/otr-verwaltung3p-vdub/releases/download/v1.0.0/otr-verwaltung3p-vdub-1.0.0.deb))
+([otr-verwaltung3p-vdub-1.0.0.deb](https://github.com/gCurse/otr-verwaltung3p-vdub/releases/download/v1.0.0/otr-verwaltung3p-vdub-1.0.0.deb)) (instabil)
 
 #### OpenSuse Leap und evtl. Tumbleweed:
 Das "Packman" repository muss aktiviert sein.
