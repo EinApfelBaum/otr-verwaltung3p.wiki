@@ -2,6 +2,7 @@
 
 ## Installation
 #### Only OS-versions providing python >= 3.6 are supported.
+The current version can cut old OTR files without vdub. Concerning the new HD format there are still problems with the positioning of the cut points. Cutting with vdub is an alternative (*Edit-> Settings->Cut->HD new 2020*: Set this to *intern-vdub*). Of course the package [otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub/) must be installed for this. The upcoming version 1.0.0b8 should address this (partially).
 
 #### Archlinux AUR:
 ##### Attention: Cutting does not work with the native Archlinux version of x264 as the ffms-demuxer is missing! I made a new package *x264-extended*: [x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz](https://github.com/gCurse/support/releases/download/0.0.1/x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz), [PKGBUILD](https://github.com/gCurse/pkgbuilds/blob/master/x264-extended/PKGBUILD) (based on *x264-git* aus dem AUR)
