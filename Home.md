@@ -1,4 +1,4 @@
-[Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Home_en)
+[Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/[en]%3Home)
 # Was ist otr-verwaltung3p?
 otr-verwaltung3p ist ein Programm zur Verwaltung und Bearbeitung _nur_ von Videoaufzeichnungen von [www.onlinetvrecorder.com](http://www.onlinetvrecorder.com)
 ## Was kann otr-verwaltung3p?
