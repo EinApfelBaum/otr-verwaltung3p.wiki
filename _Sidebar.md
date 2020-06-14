@@ -1,11 +1,11 @@
 * [Deutsch](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki)
-  * [Installation und Update](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-und-Update)
+  * [Installation](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation)
   * [Bedienung](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Bedienung)
     * [Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface)
-      * [Tastatur/Maus Shortcuts](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_shortcuts)
+      * [Tastatur/Maus Shortcuts](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface:-Tastatur-und-Maus-Shortcuts)
 
 * [English](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Home_en)
-  * [Installation and update](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-and-update_en)
+  * [Installation](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/[en]-Installation)
   * Usage
-    * [Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_en)
-      * [Keyboard/Mouse shortcuts](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_shortcuts_en)
+    * [Cutinterface](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/[en]-Cutinterface)
+      * [Keyboard/Mouse shortcuts](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface:-Keyboard-and-mouse-shortcuts)
