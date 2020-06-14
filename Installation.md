@@ -1,4 +1,4 @@
-[Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Installation-and-update_en)
+[Read in english](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/%5Ben%5D%20Installation)
 ## Installation
 #### Es werden nur Systeme unterstützt, die eine Python-Version >= 3.6 bereitstellen.
 Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden. Mit dem neuen HD-Format gibt es noch Probleme bei der Positionierung der Schnittpunkte. Schneiden mit vdub ist eine Alternative ("Bearbeiten-> Einstellungen->Schneiden->HD neu 2020" auf intern-vdub setzen). Dafür muss natürlich das Paket otr-verwaltung3p-vdub installiert sein. Die kommende Version 1.0.0b8 sollte Besserung bringen.
