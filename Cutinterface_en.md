@@ -1,1 +1,0 @@
-[Keyboard/Mouse shortcuts](https://github.com/EinApfelBaum/otr-verwaltung3p/wiki/Cutinterface_shortcuts_en)
