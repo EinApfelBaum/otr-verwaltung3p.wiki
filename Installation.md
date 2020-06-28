@@ -2,8 +2,14 @@
 ## Installation
 #### Es werden nur Systeme unterstützt, die eine Python-Version >= 3.6 bereitstellen.
 Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden. Mit dem neuen HD-Format gibt es noch Probleme bei der Positionierung der Schnittpunkte. Schneiden mit vdub ist eine Alternative ("Bearbeiten-> Einstellungen->Schneiden->HD neu 2020" auf intern-vdub setzen). Dafür muss natürlich das Paket otr-verwaltung3p-vdub installiert sein. Die kommende Version 1.0.0b8 sollte Besserung bringen.
+
+#### Patch für die Version 1.0.0b7: [otrv3p-1.0.0b7-patch-1.tar.gz](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otrv3p-1.0.0b7-patch-1.tar.gz)
+Den Patch anwenden:
+1. Otrv3p Version 1.0.0b7 reinstallieren (Vorsichtshalber. Eigentlich nur notwendig, wenn ihr eine Datei editiert habt).
+2. Den Tarball [otrv3p-1.0.0b7-patch-1.tar.gz](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otrv3p-1.0.0b7-patch-1.tar.gz) herunterladen und entpacken (z.B. tar -xf otrv3p-1.0.0b7-patch-1.tar.gz). In den entpackten Ordner wechseln und das Skript apply-otrv3p-1.0.0b7-patch-1.sh mit Root-Rechten ausführen (sudo ./apply-otrv3p-1.0.0b7-patch-1.sh). 
+
 #### Für Archlinux im AUR:
-##### Achtung: Das Schneiden funktioniert NICHT mit der nativen Archlinux Version des x264! Ich habe ein neues Paket erstellt: [x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz](https://github.com/gCurse/support/releases/download/0.0.1/x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz), [PKGBUILD](https://github.com/gCurse/pkgbuilds/blob/master/x264-extended/PKGBUILD) (basiert auf *x264-git* aus dem AUR)
+##### Achtung: Das Schneiden funktioniert NICHT mit der nativen Archlinux Version des x264! Ich habe ein neues Paket erstellt: [x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz](https://github.com/gCurse/support/releases/download/0.0.1/x264-extended-3.0.159.r2999.296494a-1-x86_64.pkg.tar.xz), [PKGBUILD](https://github.com/gCurse/pkgbuilds/blob/master/x264-extended/PKGBUILD) (basiert auf *x264-git* aus dem AUR). In der kommenden Version 1.0.0b8 kann das SmartRendering wieder mit ffmpeg erledigt werden.
 
 [otr-verwaltung3p-dev](https://aur.archlinux.org/packages/otr-verwaltung3p-dev) (semi-stabil)
 
