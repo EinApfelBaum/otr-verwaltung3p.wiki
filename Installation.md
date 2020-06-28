@@ -4,6 +4,9 @@
 Die aktuelle Version kann alte OTR-Dateien auch ohne vdub schneiden. Mit dem neuen HD-Format gibt es noch Probleme bei der Positionierung der Schnittpunkte. Schneiden mit vdub ist eine Alternative ("Bearbeiten-> Einstellungen->Schneiden->HD neu 2020" auf intern-vdub setzen). Dafür muss natürlich das Paket otr-verwaltung3p-vdub installiert sein. Die kommende Version 1.0.0b8 sollte Besserung bringen.
 
 #### Patch für die Version 1.0.0b7: [otrv3p-1.0.0b7-patch-1.tar.gz](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otrv3p-1.0.0b7-patch-1.tar.gz)
+* Behebt audio-out-of-sync nach dem Schneiden des AVI-Formates
+* Behebt Dekodieren + Schneiden: Crash, wenn zumindest für eine Datei keine Cutlist gefunden wird  / Dekodieren: Wenn die dekodierte Datei bereits existiert
+
 Den Patch anwenden:
 1. Otrv3p Version 1.0.0b7 reinstallieren (Vorsichtshalber. Eigentlich nur notwendig, wenn ihr eine Datei editiert habt).
 2. Den Tarball [otrv3p-1.0.0b7-patch-1.tar.gz](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b7/otrv3p-1.0.0b7-patch-1.tar.gz) herunterladen und entpacken (z.B. tar -xf otrv3p-1.0.0b7-patch-1.tar.gz). In den entpackten Ordner wechseln und das Skript apply-otrv3p-1.0.0b7-patch-1.sh mit Root-Rechten ausführen (sudo ./apply-otrv3p-1.0.0b7-patch-1.sh). 
