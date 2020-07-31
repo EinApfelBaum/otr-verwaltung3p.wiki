@@ -19,7 +19,7 @@
 #### OpenSuse Leap und evtl. Tumbleweed:
 Das "Packman" repository muss aktiviert sein.
 
-[otrv3p-install-opensuse_leap-dev.sh](https://github.com/gCurse/support/blob/master/otrv3p_installation_scripts/otrv3p-install-opensuse_leap-dev.sh)
+[otrv3p-install-opensuse_leap-dev.sh](https://raw.githubusercontent.com/gCurse/support/master/otrv3p_installation_scripts/otrv3p-install-opensuse_leap-dev.sh)
 
 ##### otr-verwaltung3p-vdub installieren (optional):
 1. Download [otr-verwaltung3p-vdub-1.0.0.tar.gz](https://github.com/gCurse/otr-verwaltung3p-vdub/archive/v1.0.0.tar.gz) und entpacke es (`tar -zxvf otr-verwaltung3p-vdub-1.0.0.tar.gz otr-verwaltung3p-vdub-1.0.0/intern-VirtualDub --strip-components 1`).
