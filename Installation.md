@@ -12,7 +12,7 @@
 ([otr-verwaltung3p-vdub](https://aur.archlinux.org/packages/otr-verwaltung3p-vdub/))
 
 #### Für Debian und Ubuntu:
-[otr-verwaltung3p-dev-1.0.0b8-2](https://github.com/EinApfelBaum/otr-verwaltung3p/releases/download/1.0.0b8/otr-verwaltung3p-dev-1.0.0b8-2.deb) (semi-stabil)
+[otr-verwaltung3p-dev](https://github.com/EinApfelBaum/otr-verwaltung3p/releases) (semi-stabil)
 
 ([otr-verwaltung3p-vdub-1.0.0.deb](https://github.com/gCurse/otr-verwaltung3p-vdub/releases/download/v1.0.0/otr-verwaltung3p-vdub-1.0.0.deb)) (optional)
 
